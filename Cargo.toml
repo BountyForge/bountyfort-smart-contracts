@@ -1,0 +1,20 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "contracts/bountyfort",
+]
+
+[workspace.package]
+version = "0.1.0"
+authors = ["BountyFort Maintainers"]
+edition = "2021"
+publish = false
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = false
+panic = "abort"
+lto = true
+codegen-units = 1
